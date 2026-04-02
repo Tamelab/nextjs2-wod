@@ -24,17 +24,18 @@ model User {
   role     Role   @default(USER)
 }
 
-enum Condition {
-  excellent
-  good
-  fair
-  poor
+enum Category {
+  Food
+  Sporting_Goods
+  Electronics
+  Other
 }
 
 model Stuff {
-  id        Int       @id @default(autoincrement())
-  name      String
-  quantity  Int
-  condition Condition @default(good)
-  owner     String
+  id          Int      @id @default(autoincrement())
+  name        String
+  quantity    Int
+  owner       String
+  condition   String
+  category    Category @default(Other) 
 }

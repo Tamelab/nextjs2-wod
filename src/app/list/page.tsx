@@ -32,11 +32,12 @@ const ListPage = async () => {
                   <th>Name</th>
                   <th>Quantity</th>
                   <th>Condition</th>
+                  <th>Category</th>
                   <th>Actions</th>
                 </tr>
               </thead>
               <tbody>
-                {stuff.map((item) => (
+                {stuff.map((item: { id: any; }) => (
                   <StuffItem key={item.id} {...item} />
                 ))}
               </tbody>
